@@ -1,0 +1,6 @@
+echo "model/*.pkl
+data/
+__pycache__/
+*.pyc
+.env
+.DS_Store" > .gitignore
